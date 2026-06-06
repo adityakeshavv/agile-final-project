@@ -31,7 +31,7 @@ Then [outcome]
 | **Label** | `enhancement` or `technical debt` |
 | **Story Points Estimate** | 1 / 2 / 3 / 5 / 8 |
 | **Sprint / Milestone** | Sprint 1 |
-| **Assigned To** | @your-github-username |
+| **Assigned To** | @adityakeshavv |
 | **Column** | Product Backlog / Sprint Backlog / In Progress / Review/QA / Done |
 
 ---
